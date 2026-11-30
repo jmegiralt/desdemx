@@ -4,24 +4,25 @@
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  grid-gap: 0;
+  grid-gap: .5rem;
+  padding: .5rem;
 
   @include md {
     grid-template-columns: 1fr 1fr 1fr;
   }
 
   @include lg {
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
   }
 
   div,
   .col-3 {
-    min-height: 180px;
+    min-height: 160px;
     @include md {
       min-height: 260px;
     }
     @include lg {
-      min-height: 280px;
+      min-height: 300px;
     }
     width: 100%;
     background-position: center !important;

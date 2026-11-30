@@ -7,4 +7,4 @@ permalink: '/contacto'
 contact:
 ---
 
-Ponte en contacto con nosotros a través del formulario o envíanos un correo a hola@desdestudio.com y estaremos encantados de atenderte.
+Ponte en contacto con nosotros a través del formulario y estaremos encantados de atenderte.

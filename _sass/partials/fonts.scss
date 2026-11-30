@@ -19,7 +19,7 @@ h4,
 h5,
 h6 {
   font-family: $font;
-  font-weight: 800;
+  font-weight: 600;
   font-display: swap;
   margin-bottom: .5rem;
 }
@@ -34,7 +34,7 @@ h1 {
     margin-bottom: 1rem;
   }
   @include lg {
-    font-size: 3.2rem;
+    font-size: 3rem;
   }
 
   &.home {
@@ -82,7 +82,7 @@ h4 {
 h5 {
   font-size: 1rem;
   line-height: 1em;
-  font-weight: 700;
+  font-weight: 600;
   @include lg {
   }
 }
