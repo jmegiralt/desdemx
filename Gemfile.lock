@@ -5,6 +5,7 @@ GEM
       public_suffix (>= 2.0.2, < 6.0)
     colorator (1.1.0)
     concurrent-ruby (1.1.10)
+    csv (3.3.7)
     em-websocket (0.5.3)
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
@@ -36,6 +37,7 @@ GEM
     listen (3.7.1)
       rb-fsevent (~> 0.10, >= 0.10.3)
       rb-inotify (~> 0.9, >= 0.9.10)
+    logger (1.7.0)
     mercenary (0.3.6)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
@@ -57,10 +59,12 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
+  csv
   jekyll (~> 3.8.5)
   liquid (~> 4.0, >= 4.0.4)
+  logger
   rexml
   webrick (~> 1.9)
 
 BUNDLED WITH
-   4.1.1
+  4.1.1
