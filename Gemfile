@@ -8,6 +8,7 @@ gem "webrick", "~> 1.9"
 # Ruby 3.4 compatibility
 gem "csv"
 gem "logger"
+gem "base64"
 
 group :jekyll_plugins do
 end
