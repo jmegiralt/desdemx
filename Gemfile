@@ -9,7 +9,11 @@ source "https://rubygems.org"
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 gem "jekyll", "~> 3.8.5"
+gem 'liquid', '~> 4.0', '>= 4.0.4'
+gem 'rexml'
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
 end
+
+gem "webrick", "~> 1.9"
