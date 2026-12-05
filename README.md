@@ -1,6 +1,6 @@
 # Desde Studio MX
 
-Welcome to the repo for the portfolio of Desde Studio México
+Welcome to the repo for the portfolio of Desde México
 
 ---
 
